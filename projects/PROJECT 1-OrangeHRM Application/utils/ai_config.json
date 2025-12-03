@@ -1,0 +1,45 @@
+{
+    "healing": {
+        "enabled": true,
+        "max_retries": 3,
+        "selector_strategies": [
+            "text_based",
+            "role_based",
+            "placeholder_based",
+            "partial_match",
+            "parent_child",
+            "ai_discovery"
+        ],
+        "auto_update_tests": true,
+        "create_backups": true
+    },
+    "error_recovery": {
+        "enabled": true,
+        "max_attempts": 3,
+        "exponential_backoff": true,
+        "log_recoveries": true
+    },
+    "monitoring": {
+        "health_check_enabled": true,
+        "health_check_schedule": "daily",
+        "auto_repair": true,
+        "alert_on_issues": false
+    },
+    "learning": {
+        "store_failures": true,
+        "store_successes": true,
+        "pattern_recognition": true,
+        "predictive_fixes": true
+    },
+    "scanning": {
+        "auto_scan": false,
+        "scan_schedule": "weekly",
+        "auto_apply_fixes": false
+    },
+    "logging": {
+        "log_healing_activities": true,
+        "log_error_recoveries": true,
+        "log_health_checks": true,
+        "log_directory": "reports/healing-logs"
+    }
+}

@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Playwright
+.playwright/
+playwright-report/
+test-results/
+
+# Test Reports
+reports/
+*.html
+allure-results/
+allure-report/
+allure-history/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+healing-logs/
+
+# Sensitive Data
+*.json.backup*
+state.json
+auth_state.json
+
+# Node modules (if any)
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# AI Database (optional - remove if you want to share learning data)
+healing_database.json
+
+# Screenshots and videos
+screenshots/
+videos/
+traces/

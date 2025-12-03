@@ -1,0 +1,259 @@
+{
+  "workflows": [
+    {
+      "name": "Admin - Search System User",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers"
+        },
+        {
+          "action": "fill",
+          "selector": "div.oxd-input-group:has(label:text('Username')) input",
+          "value": "Admin"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 2000
+        }
+      ]
+    },
+    {
+      "name": "PIM - Add Employee",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee"
+        },
+        {
+          "action": "fill",
+          "selector": "input[name='firstName']",
+          "value": "Test"
+        },
+        {
+          "action": "fill",
+          "selector": "input[name='lastName']",
+          "value": "User"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 5000
+        }
+      ]
+    },
+    {
+      "name": "PIM - Search Employee",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPimModule"
+        },
+        {
+          "action": "fill",
+          "selector": "div.oxd-input-group:has(label:text('Employee Name')) input:first-child",
+          "value": "Test User"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 2000
+        }
+      ]
+    },
+    {
+      "name": "Leave - View Leave List",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/leave/viewLeaveList"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 2000
+        }
+      ]
+    },
+    {
+      "name": "Recruitment - View Candidates",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates"
+        },
+        {
+          "action": "click",
+          "selector": "button:has-text('Add')"
+        },
+        {
+          "action": "wait",
+          "ms": 1000
+        },
+        {
+          "action": "fill",
+          "selector": "input[name='firstName']",
+          "value": "Jane"
+        },
+        {
+          "action": "fill",
+          "selector": "input[name='lastName']",
+          "value": "Doe"
+        },
+        {
+          "action": "fill",
+          "selector": "div:has(label:text('Email')) input",
+          "value": "jane.doe@example.com"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        }
+      ]
+    },
+    {
+      "name": "Directory - Search",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/directory/viewDirectory"
+        },
+        {
+          "action": "fill",
+          "selector": "input[placeholder='Type for hints...']",
+          "value": "Peter"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 2000
+        }
+      ]
+    },
+    {
+      "name": "Buzz - Post Update",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/buzz/viewBuzz"
+        },
+        {
+          "action": "fill",
+          "selector": "textarea.oxd-buzz-post-input",
+          "value": "Automated Test Post"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 2000
+        }
+      ]
+    },
+    {
+      "name": "Time - View Timesheets",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/time/viewEmployeeTimesheet"
+        },
+        {
+          "action": "wait",
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "name": "My Info - View Details",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMyDetails"
+        },
+        {
+          "action": "wait",
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "name": "Performance - View Reviews",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/performance/searchEvaluatePerformanceReview"
+        },
+        {
+          "action": "wait",
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "name": "Dashboard - View",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
+        },
+        {
+          "action": "wait",
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "name": "Maintenance - Access",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/maintenance/purgeEmployee"
+        },
+        {
+          "action": "fill",
+          "selector": "input[name='password']",
+          "value": "admin123"
+        },
+        {
+          "action": "click",
+          "selector": "button[type='submit']"
+        },
+        {
+          "action": "wait",
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "name": "Claim - View Claims",
+      "steps": [
+        {
+          "action": "navigate",
+          "url": "https://opensource-demo.orangehrmlive.com/web/index.php/claim/viewAssignClaim"
+        },
+        {
+          "action": "wait",
+          "ms": 3000
+        }
+      ]
+    }
+  ]
+}
